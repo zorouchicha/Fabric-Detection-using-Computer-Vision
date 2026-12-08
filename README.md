@@ -2,6 +2,9 @@
 
 This repository compares two object detection models, YOLO11n and RT-DETR-L, on a 6-class fabric defect dataset. Everything was built and tested on a Windows 11 laptop with an RTX 3050 (4 GB VRAM) within an 8-hour assignment budget.
 
+git clone https://github.com/zorouchicha/Fabric-Detection-using-Computer-Vision.git
+cd Fabric-Detection-using-Computer-Vision/Fabric_Defect_Comparison
+
 # Dataset
 
 - Source: [Mendeley Data — Fabric Defect Detection](https://data.mendeley.com/datasets/y62b4pfyz2/1)
