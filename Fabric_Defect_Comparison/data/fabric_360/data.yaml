@@ -1,0 +1,12 @@
+path: C:\Users\Hitesh\OneDrive\Desktop\RS_Project\Fabric_Defect_Comparison\data\fabric_360
+train: images/train
+val: images/val
+test: images/test
+nc: 6
+names:
+- Broken_button
+- Button_hike
+- Color_defect
+- Foreign_yarn
+- Hole
+- Sewing_error

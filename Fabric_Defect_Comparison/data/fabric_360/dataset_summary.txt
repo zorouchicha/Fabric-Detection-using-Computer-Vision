@@ -1,0 +1,49 @@
+FABRIC DEFECT DATASET & ANNOTATION QUALITY SUMMARY
+==================================================
+Source URL: https://data.mendeley.com/datasets/y62b4pfyz2/1
+DOI: 10.17632/y62b4pfyz2.1
+License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+
+1. RAW DATASET INSPECTION & CLEANING
+  Total COCO image entries scanned: 2468
+  Missing image files: 0
+  Corrupted/unreadable images: 0
+  Images with no defect boxes: 25
+  Explicit '_augmented_' images skipped: 725
+  Invalid/clipped zero-area bbox annotations skipped: 0
+  Exact MD5 duplicates removed: 0
+  Shared source-stem variants removed: 1004
+  Perceptual near-duplicates removed (pHash <= 6): 4
+  Usable unique scene images available: 710
+  Image dimensions observed: {(640, 640): 2468}
+
+2. SELECTED SUBSET & SPLIT METHOD
+  Selected images: 300 (target=300, 6 defect classes)
+  Total bounding boxes in selected dataset: 356
+  Split method: Stratified 70% train / 15% val / 15% test (seed=42) by dominant class
+  Cross-split leakage check: PASSED (disjoint base stems, MD5s, and pHash <= 6)
+
+3. SPLIT & CLASS DISTRIBUTION (IMAGES / BOXES)
+  TRAIN: 210 images, 237 bounding boxes
+    - Broken_button: 37 images, 44 boxes
+    - Button_hike: 37 images, 38 boxes
+    - Color_defect: 37 images, 49 boxes
+    - Foreign_yarn: 25 images, 27 boxes
+    - Hole: 37 images, 42 boxes
+    - Sewing_error: 37 images, 37 boxes
+
+  VAL: 45 images, 55 bounding boxes
+    - Broken_button: 8 images, 10 boxes
+    - Button_hike: 8 images, 8 boxes
+    - Color_defect: 8 images, 16 boxes
+    - Foreign_yarn: 5 images, 5 boxes
+    - Hole: 8 images, 8 boxes
+    - Sewing_error: 8 images, 8 boxes
+
+  TEST: 45 images, 64 bounding boxes
+    - Broken_button: 8 images, 10 boxes
+    - Button_hike: 8 images, 9 boxes
+    - Color_defect: 8 images, 19 boxes
+    - Foreign_yarn: 6 images, 6 boxes
+    - Hole: 8 images, 13 boxes
+    - Sewing_error: 7 images, 7 boxes

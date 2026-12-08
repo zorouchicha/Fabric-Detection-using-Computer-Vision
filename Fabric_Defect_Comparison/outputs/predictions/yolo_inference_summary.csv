@@ -1,0 +1,13 @@
+model,image,detections,inference_time_seconds,confidence_threshold
+yolo,test_0000.jpg,0,0.880106,0.25
+yolo,test_0001.jpg,0,0.034604,0.25
+yolo,test_0002.jpg,1,0.195254,0.25
+yolo,test_0003.jpg,1,0.035154,0.25
+yolo,test_0004.jpg,3,0.038921,0.25
+yolo,test_0005.jpg,1,0.036264,0.25
+yolo,test_0006.jpg,0,0.032053,0.25
+yolo,test_0007.jpg,1,0.036592,0.25
+yolo,test_0008.jpg,0,0.034976,0.25
+yolo,test_0011.jpg,2,0.035889,0.25
+yolo,TOTAL,9,1.359813,0.25
+yolo,AVERAGE_PER_IMAGE,,0.135981,0.25

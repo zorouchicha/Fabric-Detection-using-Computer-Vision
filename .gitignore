@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+runs/
+*.log
+.DS_Store
+Thumbs.db
+
+Fabric_Defect_Comparison/data/raw/
+Fabric_Defect_Comparison/models/yolo/training/
+Fabric_Defect_Comparison/models/rtdetr/training/
+*.pt

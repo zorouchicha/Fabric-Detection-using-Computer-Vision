@@ -1,0 +1,13 @@
+model,image,detections,inference_time_seconds,confidence_threshold
+rtdetr,test_0000.jpg,0,3.360574,0.25
+rtdetr,test_0001.jpg,0,0.081038,0.25
+rtdetr,test_0002.jpg,0,0.081739,0.25
+rtdetr,test_0003.jpg,0,0.07786,0.25
+rtdetr,test_0004.jpg,0,0.077321,0.25
+rtdetr,test_0005.jpg,0,0.073994,0.25
+rtdetr,test_0006.jpg,0,0.074671,0.25
+rtdetr,test_0007.jpg,0,0.076329,0.25
+rtdetr,test_0008.jpg,0,0.076669,0.25
+rtdetr,test_0011.jpg,0,0.075783,0.25
+rtdetr,TOTAL,0,4.05598,0.25
+rtdetr,AVERAGE_PER_IMAGE,,0.405598,0.25

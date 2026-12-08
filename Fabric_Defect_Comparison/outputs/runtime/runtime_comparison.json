@@ -1,0 +1,38 @@
+[
+  {
+    "model": "YOLO11n",
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "image_size": 416,
+    "test_images": 45,
+    "warmup_images": 5,
+    "repeat_passes": 3,
+    "gpu_synchronized": true,
+    "model_file_size_mb": 5.19,
+    "peak_inference_gpu_mb": 51.82,
+    "preprocess_ms": 2.171,
+    "inference_ms": 23.665,
+    "postprocess_ms": 3.714,
+    "avg_latency_excl_disk_io_ms": 29.958,
+    "throughput_excl_disk_io_fps": 33.38,
+    "avg_latency_incl_disk_io_ms": 44.035,
+    "throughput_incl_disk_io_fps": 22.71
+  },
+  {
+    "model": "RT-DETR-L",
+    "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "image_size": 416,
+    "test_images": 45,
+    "warmup_images": 5,
+    "repeat_passes": 3,
+    "gpu_synchronized": true,
+    "model_file_size_mb": 63.09,
+    "peak_inference_gpu_mb": 200.65,
+    "preprocess_ms": 4.189,
+    "inference_ms": 139.914,
+    "postprocess_ms": 3.419,
+    "avg_latency_excl_disk_io_ms": 148.284,
+    "throughput_excl_disk_io_fps": 6.74,
+    "avg_latency_incl_disk_io_ms": 161.909,
+    "throughput_incl_disk_io_fps": 6.18
+  }
+]

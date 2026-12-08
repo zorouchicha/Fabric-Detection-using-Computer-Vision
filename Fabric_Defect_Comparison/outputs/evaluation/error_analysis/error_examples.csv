@@ -1,0 +1,5 @@
+category,image,description,gt_classes,yolo_tp,yolo_fp,yolo_fn,rtdetr_tp,rtdetr_fp,rtdetr_fn,saved_panel
+correct_detection,test_0002.jpg,Clean correct detection by YOLO11n vs RT-DETR-L,Broken_button,1,0,0,0,0,1,correct_detection_test_0002.jpg
+missed_defect,test_0000.jpg,Missed defect (false negative) example,Foreign_yarn,0,0,1,0,0,1,missed_defect_test_0000.jpg
+small_defect,test_0001.jpg,Small-defect (<2% image area) comparison,Sewing_error,0,0,1,0,0,1,small_defect_test_0001.jpg
+false_positive,test_0004.jpg,False positive example (spurious or misclassified detection),Color_defect;Color_defect;Color_defect;Color_defect;Color_defect;Color_defect;Color_defect,1,2,6,0,0,7,false_positive_test_0004.jpg
